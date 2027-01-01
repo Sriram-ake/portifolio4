@@ -1,7 +1,13 @@
 import React, { useState } from 'react';
 import { ExternalLink, Github, Sparkles } from 'lucide-react';
 import { EXPERIMENTS, PROFILE } from '../../data/portfolio';
-import { SparkleSticker } from '../Stickers';
+import {
+  BoltSticker,
+  DaisySticker,
+  RocketSticker,
+  SparkleSticker,
+  TerminalPillSticker,
+} from '../Stickers';
 
 const MINI_QUESTIONS = [
   {
@@ -31,6 +37,13 @@ export const BuildsArtboard: React.FC = () => {
       <SparkleSticker
         style={{ top: -18, left: 48, transform: 'rotate(-10deg)' }}
         color="#e07a2c"
+      />
+      <DaisySticker style={{ top: -22, right: 56, transform: 'rotate(10deg)' }} size={58} />
+      <RocketSticker style={{ bottom: -22, left: 44, transform: 'rotate(-12deg)' }} />
+      <BoltSticker style={{ bottom: 88, right: -18, transform: 'rotate(14deg)' }} />
+      <TerminalPillSticker
+        style={{ top: 28, right: 224, transform: 'rotate(-3deg)' }}
+        text="6 active repos"
       />
 
       <div className="builds-header">

@@ -1,6 +1,12 @@
 import React from 'react';
 import { Cloud, Cpu, Server, Sparkles } from 'lucide-react';
 import { INTERESTS, JOURNEY_STAMPS, PROFILE } from '../../data/portfolio';
+import {
+  CoffeeCupSticker,
+  DoodleHeartSticker,
+  SparkleSticker,
+  WashiTape,
+} from '../Stickers';
 
 const renderIcon = (name: string, color: string) => {
   switch (name) {
@@ -18,6 +24,12 @@ const renderIcon = (name: string, color: string) => {
 export const AboutArtboard: React.FC = () => {
   return (
     <article className="about-artboard">
+      <DoodleHeartSticker style={{ top: -18, right: 48, transform: 'rotate(10deg)' }} />
+      <CoffeeCupSticker style={{ bottom: -22, right: 46, transform: 'rotate(6deg)' }} />
+      <SparkleSticker
+        style={{ bottom: 64, left: -18, transform: 'rotate(-14deg)' }}
+        color="#145858"
+      />
       <div className="about-top">
         <div>
           <span
@@ -42,6 +54,10 @@ export const AboutArtboard: React.FC = () => {
 
         {/* Passport Card */}
         <figure className="passport-card" style={{ margin: 0 }}>
+          <WashiTape
+            style={{ top: -12, left: '50%', transform: 'translateX(-50%) rotate(2deg)', width: 102 }}
+            color="rgba(182, 212, 206, 0.78)"
+          />
           <div className="passport-header">
             <span>Developer Passport</span>
             <span>IND · {PROFILE.graduation}</span>

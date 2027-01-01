@@ -1,7 +1,14 @@
 import React, { useState } from 'react';
 import { Check, Copy, Github, Linkedin, Mail, MapPin } from 'lucide-react';
 import { PROFILE } from '../../data/portfolio';
-import { PaperPlaneSticker, SparkleSticker } from '../Stickers';
+import {
+  DaisySticker,
+  DoodleHeartSticker,
+  HeadphonesSticker,
+  PaperPlaneSticker,
+  SparkleSticker,
+  StarburstSticker,
+} from '../Stickers';
 
 export const ContactArtboard: React.FC = () => {
   const [copied, setCopied] = useState(false);
@@ -21,6 +28,15 @@ export const ContactArtboard: React.FC = () => {
       <PaperPlaneSticker
         style={{ top: 58, right: 110, transform: 'rotate(8deg)' }}
         color="#145858"
+      />
+      <DaisySticker style={{ top: 68, left: 96, transform: 'rotate(-12deg)' }} size={60} />
+      <HeadphonesSticker style={{ bottom: 72, right: 92, transform: 'rotate(9deg)' }} />
+      <DoodleHeartSticker style={{ top: 158, left: 164, transform: 'rotate(-10deg)' }} />
+      <StarburstSticker
+        style={{ bottom: -16, left: '50%', transform: 'translateX(-50%) rotate(-2deg)' }}
+        label="LET'S COLLABORATE"
+        bg="#eaf2f1"
+        fg="#145858"
       />
       <SparkleSticker
         style={{ bottom: 88, left: 105, transform: 'rotate(-12deg)' }}

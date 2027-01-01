@@ -361,6 +361,30 @@ export function App() {
               GitHub repo instantly.
             </p>
           </div>
+
+          {/* Mint sticky note near Builds & About */}
+          <div
+            className="canvas-sticky-note sticky-mint"
+            style={{ left: 5930, top: 110, transform: 'rotate(4deg)' }}
+          >
+            <span className="sticky-pin" style={{ background: '#145858' }} />
+            <div className="sticky-title">Currently</div>
+            <p className="sticky-text">
+              Exploring Java Spring Boot microservices, Kotlin Compose &amp; tool-calling AI agents.
+            </p>
+          </div>
+
+          {/* Soft pink sticky note near Contact */}
+          <div
+            className="canvas-sticky-note sticky-pink"
+            style={{ left: 7130, top: 520, transform: 'rotate(-3deg)' }}
+          >
+            <span className="sticky-pin" style={{ background: '#e64980' }} />
+            <div className="sticky-title">Say hi!</div>
+            <p className="sticky-text">
+              Open for software internships, cool collaborations &amp; coffee chats.
+            </p>
+          </div>
         </div>
       </div>
     </>

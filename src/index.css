@@ -1294,7 +1294,76 @@ a {
   position: absolute;
   pointer-events: none;
   z-index: 5;
-  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.08));
+  filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.1));
+}
+
+.sticker-pill-dark {
+  background: #1a1d1c;
+  color: #e6f4f1;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 2.5px solid #ffffff;
+  white-space: nowrap;
+}
+
+.sticker-badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 2.5px solid #ffffff;
+  white-space: nowrap;
+}
+
+.washi-tape {
+  height: 24px;
+  border-radius: 3px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  z-index: 10;
+  opacity: 0.9;
+}
+
+.figma-cursor-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  z-index: 10;
+}
+
+.figma-cursor-name {
+  background: #145858;
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-top: 14px;
+  box-shadow: 0 4px 10px rgba(20, 88, 88, 0.28);
+}
+
+.sticky-mint {
+  background: #dff5ee;
+  border-color: #b7e1d4;
+}
+
+.sticky-mint .sticky-title,
+.sticky-mint .sticky-text {
+  color: #13463d;
+}
+
+.sticky-pink {
+  background: #ffe3ec;
+  border-color: #f8bed0;
+}
+
+.sticky-pink .sticky-title,
+.sticky-pink .sticky-text {
+  color: #6b1d39;
 }
 
 /* Command Palette Trigger */

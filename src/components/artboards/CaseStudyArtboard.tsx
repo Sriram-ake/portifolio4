@@ -1,7 +1,14 @@
 import React from 'react';
 import { ExternalLink, Terminal, ShieldCheck, Cpu, Sparkles } from 'lucide-react';
 import { CaseStudy } from '../../data/portfolio';
-import { CornerBadgeSticker } from '../Stickers';
+import {
+  CornerBadgeSticker,
+  HeadphonesSticker,
+  RocketSticker,
+  SparkleSticker,
+  StarburstSticker,
+  WashiTape,
+} from '../Stickers';
 
 interface CaseStudyArtboardProps {
   study: CaseStudy;
@@ -260,6 +267,34 @@ export const CaseStudyArtboard: React.FC<CaseStudyArtboardProps> = ({ study }) =
       <CornerBadgeSticker
         kind={study.sticker}
         style={{ top: -18, right: 36, transform: 'rotate(8deg)' }}
+      />
+      <WashiTape
+        style={{ top: -12, left: 48, transform: 'rotate(-3deg)', width: 108 }}
+        color={
+          study.id === 'work-dcc'
+            ? 'rgba(130, 200, 194, 0.7)'
+            : study.id === 'work-masteria'
+            ? 'rgba(190, 175, 255, 0.72)'
+            : 'rgba(147, 197, 253, 0.72)'
+        }
+      />
+      {study.id === 'work-dcc' && (
+        <RocketSticker style={{ bottom: -20, left: 34, transform: 'rotate(-10deg)' }} />
+      )}
+      {study.id === 'work-masteria' && (
+        <StarburstSticker
+          style={{ bottom: -16, right: 44, transform: 'rotate(5deg)' }}
+          label="PLAYABLE RPG"
+          bg="#efeaff"
+          fg="#4c2fd6"
+        />
+      )}
+      {study.id === 'work-jarvis' && (
+        <HeadphonesSticker style={{ bottom: -20, left: 40, transform: 'rotate(-8deg)' }} />
+      )}
+      <SparkleSticker
+        style={{ bottom: 26, right: -16, transform: 'rotate(16deg)' }}
+        color={study.accentColor}
       />
 
       <div className="case-kicker-row">

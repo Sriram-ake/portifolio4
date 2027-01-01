@@ -2,10 +2,17 @@ import React from 'react';
 import { ArrowRight, Github, GraduationCap, MapPin } from 'lucide-react';
 import { ArtboardId, PROFILE } from '../../data/portfolio';
 import {
+  BoltSticker,
+  CoffeeCupSticker,
   CurvedArrowBlue,
+  DaisySticker,
+  FigmaCursorTag,
   PaperPlaneSticker,
   PixelBotSticker,
   SparkleSticker,
+  StarburstSticker,
+  TerminalPillSticker,
+  WashiTape,
 } from '../Stickers';
 
 interface HomeArtboardProps {
@@ -16,11 +23,18 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
   return (
     <div className="home-artboard">
       <SparkleSticker style={{ top: -18, left: 32, transform: 'rotate(-14deg)' }} color="#f6c445" />
+      <BoltSticker style={{ top: 44, left: 392, transform: 'rotate(12deg)' }} />
+      <CoffeeCupSticker style={{ bottom: -22, left: 42, transform: 'rotate(-8deg)' }} />
+      <TerminalPillSticker
+        style={{ bottom: 44, left: 404, transform: 'rotate(-4deg)' }}
+        text=">_ full-stack + AI"
+      />
       <PaperPlaneSticker
-        style={{ bottom: 52, left: 495, transform: 'rotate(-6deg)' }}
+        style={{ bottom: 92, left: 530, transform: 'rotate(-6deg)' }}
         color="#7b61ff"
       />
       <PixelBotSticker style={{ bottom: -18, right: 64, transform: 'rotate(5deg)' }} />
+      <FigmaCursorTag style={{ top: 34, right: 34 }} name="Sri Ram · building" />
 
       <div>
         <div className="home-eyebrow">
@@ -78,11 +92,20 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
       </div>
 
       <div className="home-visual">
-        <SparkleSticker
-          style={{ top: -22, right: 16, transform: 'rotate(18deg)' }}
-          color="#ff85a1"
+        <DaisySticker
+          style={{ top: -28, right: -6, transform: 'rotate(14deg)', zIndex: 9 }}
+          size={68}
+        />
+        <StarburstSticker
+          style={{ bottom: -12, left: -12, transform: 'rotate(-7deg)', zIndex: 9 }}
+          label="OPEN TO INTERN"
+          bg="#ffe066"
+          fg="#3d2b1f"
         />
         <div className="polaroid-card">
+          <WashiTape
+            style={{ top: -14, left: '50%', transform: 'translateX(-50%) rotate(-4deg)', width: 96 }}
+          />
           <div className="polaroid-art polaroid-photo-wrap">
             <img
               src="/profile.jpg"
