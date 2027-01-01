@@ -110,7 +110,7 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
           />
           <div className="polaroid-art polaroid-photo-wrap">
             <img
-              src="/profile.jpg?v=5"
+              src="/profile.jpg?v=6"
               alt={PROFILE.fullName}
               className="polaroid-photo"
               style={{ transform: `scale(${photoZoom})` }}
