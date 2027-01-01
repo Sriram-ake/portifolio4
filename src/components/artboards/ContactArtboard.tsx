@@ -1,5 +1,15 @@
 import React, { useState } from 'react';
-import { Check, Copy, Github, Linkedin, Mail, MapPin } from 'lucide-react';
+import {
+  Check,
+  Clock,
+  Copy,
+  Github,
+  Globe,
+  Linkedin,
+  Mail,
+  MapPin,
+  Send,
+} from 'lucide-react';
 import { PROFILE } from '../../data/portfolio';
 import {
   DaisySticker,
@@ -10,8 +20,12 @@ import {
   StarburstSticker,
 } from '../Stickers';
 
+const TOPICS = ['Internship', 'Full-Stack Project', 'AI Collaboration', 'Just saying hi'];
+
 export const ContactArtboard: React.FC = () => {
   const [copied, setCopied] = useState(false);
+  const [topic, setTopic] = useState(TOPICS[0]);
+  const [note, setNote] = useState('');
 
   const handleCopy = async () => {
     try {
@@ -23,15 +37,24 @@ export const ContactArtboard: React.FC = () => {
     }
   };
 
+  const handleSendMail = (e: React.FormEvent) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(`[Portfolio] ${topic}`);
+    const body = encodeURIComponent(
+      note.trim() || `Hi ${PROFILE.firstName},\n\nI saw your portfolio and wanted to connect about ${topic.toLowerCase()}.`
+    );
+    window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
+  };
+
   return (
     <article className="contact-artboard">
       <PaperPlaneSticker
-        style={{ top: 58, right: 110, transform: 'rotate(8deg)' }}
+        style={{ top: 52, right: 102, transform: 'rotate(8deg)' }}
         color="#145858"
       />
-      <DaisySticker style={{ top: 68, left: 96, transform: 'rotate(-12deg)' }} size={60} />
-      <HeadphonesSticker style={{ bottom: 72, right: 92, transform: 'rotate(9deg)' }} />
-      <DoodleHeartSticker style={{ top: 158, left: 164, transform: 'rotate(-10deg)' }} />
+      <DaisySticker style={{ top: 62, left: 88, transform: 'rotate(-12deg)' }} size={58} />
+      <HeadphonesSticker style={{ bottom: 64, right: 78, transform: 'rotate(9deg)' }} />
+      <DoodleHeartSticker style={{ top: 152, left: 156, transform: 'rotate(-10deg)' }} />
       <StarburstSticker
         style={{ bottom: -16, left: '50%', transform: 'translateX(-50%) rotate(-2deg)' }}
         label="LET'S COLLABORATE"
@@ -39,17 +62,18 @@ export const ContactArtboard: React.FC = () => {
         fg="#145858"
       />
       <SparkleSticker
-        style={{ bottom: 88, left: 105, transform: 'rotate(-12deg)' }}
+        style={{ bottom: 82, left: 96, transform: 'rotate(-12deg)' }}
         color="#f6c445"
       />
 
-      <span className="case-tag" style={{ color: '#145858', background: '#eaf2f1' }}>
-        Contact
-      </span>
+      <div className="availability-pill">
+        <span className="availability-dot" />
+        Available for internships &amp; collaborations
+      </div>
+
       <h2 className="contact-heading">Let&apos;s build something together.</h2>
       <p className="contact-sub">
-        Open to software engineering internships, full-stack collaborations, and interesting AI
-        systems projects.
+        Reach out directly via email, LinkedIn, or GitHub — or draft a quick note below.
       </p>
 
       <div className="contact-cards-grid">
@@ -71,11 +95,7 @@ export const ContactArtboard: React.FC = () => {
             <span className="contact-label">Email</span>
             <span className="contact-value">{PROFILE.email}</span>
           </a>
-          <button
-            type="button"
-            className="copy-email-btn"
-            onClick={handleCopy}
-          >
+          <button type="button" className="copy-email-btn" onClick={handleCopy}>
             {copied ? <Check size={12} /> : <Copy size={12} />}
             {copied ? 'Copied!' : 'Copy email'}
           </button>
@@ -92,6 +112,7 @@ export const ContactArtboard: React.FC = () => {
           </span>
           <span className="contact-label">LinkedIn</span>
           <span className="contact-value">{PROFILE.linkedinHandle}</span>
+          <span className="contact-card-sub">Connect &amp; message</span>
         </a>
 
         <a
@@ -105,12 +126,52 @@ export const ContactArtboard: React.FC = () => {
           </span>
           <span className="contact-label">GitHub</span>
           <span className="contact-value">{PROFILE.githubHandle}</span>
+          <span className="contact-card-sub">Explore all repos</span>
         </a>
       </div>
 
-      <div className="contact-footer">
-        <MapPin size={14} color="#145858" />
-        Based in {PROFILE.location}
+      {/* Quick Message Composer (opens pre-filled email client) */}
+      <form className="contact-composer" onSubmit={handleSendMail}>
+        <div className="composer-topics">
+          {TOPICS.map((item) => (
+            <button
+              key={item}
+              type="button"
+              className={`topic-pill ${topic === item ? 'is-active' : ''}`}
+              onClick={() => setTopic(item)}
+            >
+              {item}
+            </button>
+          ))}
+        </div>
+        <div className="composer-row">
+          <input
+            type="text"
+            className="composer-input"
+            placeholder={`Write a quick note about "${topic}"...`}
+            value={note}
+            onChange={(e) => setNote(e.target.value)}
+          />
+          <button type="submit" className="btn-primary composer-send-btn">
+            <Send size={14} />
+            Open in Email
+          </button>
+        </div>
+      </form>
+
+      <div className="contact-meta-strip">
+        <span className="contact-footer">
+          <MapPin size={14} color="#145858" />
+          {PROFILE.location}
+        </span>
+        <span className="contact-footer">
+          <Clock size={14} color="#145858" />
+          IST (UTC+5:30) · Replies within 24h
+        </span>
+        <span className="contact-footer">
+          <Globe size={14} color="#145858" />
+          Open to Remote &amp; India
+        </span>
       </div>
     </article>
   );

@@ -124,7 +124,11 @@ export function App() {
   // Pointer drag pan
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;
-    if (target.closest('a, button, input, .work-popover, .interactive-demo-strip')) {
+    if (
+      target.closest(
+        'a, button, input, textarea, .work-popover, .interactive-demo-strip, .contact-composer'
+      )
+    ) {
       return;
     }
     stopAnimation();
