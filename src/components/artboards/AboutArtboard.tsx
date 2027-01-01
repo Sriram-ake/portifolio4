@@ -65,7 +65,7 @@ export const AboutArtboard: React.FC = () => {
           <div className="passport-body">
             <div className="passport-photo">
               <img
-                src="/profile.jpg?v=3"
+                src="/profile.jpg?v=4"
                 alt={PROFILE.fullName}
                 className="passport-photo-img"
               />
