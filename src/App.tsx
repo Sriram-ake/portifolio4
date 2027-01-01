@@ -201,7 +201,7 @@ export function App() {
     return () => el.removeEventListener('wheel', handleWheel);
   }, [updateNearestArtboard]);
 
-  // Keyboard navigation (Left / Right arrows + Ctrl+K / Cmd+K palette)
+  // Keyboard navigation (Left / Right arrows + Ctrl+K palette + + / - / 0 zoom)
   useEffect(() => {
     const handleKey = (e: KeyboardEvent) => {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
@@ -210,6 +210,23 @@ export function App() {
         return;
       }
       if (paletteOpen) return;
+      if ((e.target as HTMLElement)?.closest('input, textarea')) return;
+
+      if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        handleZoomChange(Math.min(1.5, Number((cameraRef.current.zoom + 0.1).toFixed(2))));
+        return;
+      }
+      if (e.key === '-' || e.key === '_') {
+        e.preventDefault();
+        handleZoomChange(Math.max(0.35, Number((cameraRef.current.zoom - 0.1).toFixed(2))));
+        return;
+      }
+      if (e.key === '0') {
+        e.preventDefault();
+        handleResetView();
+        return;
+      }
       if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
         const idx = ARTBOARDS.findIndex((a) => a.id === activeId);
         const nextIdx =

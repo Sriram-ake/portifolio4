@@ -58,7 +58,7 @@ export const FloatingChrome: React.FC<FloatingChromeProps> = ({
         title="Go to Home artboard"
       >
         <img
-          src="/profile.jpg"
+          src="/profile.jpg?v=2"
           alt={PROFILE.fullName}
           className="title-avatar title-avatar-img"
         />

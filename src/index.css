@@ -616,7 +616,7 @@ a {
 
 .polaroid-photo-wrap {
   padding: 0;
-  background: #0d0d0d;
+  background: #d9e6ec;
   height: 360px;
 }
 
@@ -626,6 +626,36 @@ a {
   object-fit: cover;
   object-position: center 15%;
   display: block;
+  transition: transform 0.25s ease;
+  transform-origin: center 28%;
+}
+
+.photo-zoom-controls {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: flex;
+  gap: 5px;
+  z-index: 6;
+}
+
+.photo-zoom-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: rgba(20, 88, 88, 0.85);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.photo-zoom-btn:hover {
+  background: var(--accent-hover);
+  transform: scale(1.06);
 }
 
 .polaroid-caption {
@@ -1762,10 +1792,12 @@ a {
   .palette-trigger-kbd {
     display: none;
   }
-  .canvas-hint {
-    display: none;
-  }
   .chrome-zoom {
+    bottom: 84px;
+    right: 12px;
+    padding: 4px 8px;
+  }
+  .canvas-hint {
     display: none;
   }
   .chrome-dock {

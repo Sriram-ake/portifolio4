@@ -1,5 +1,5 @@
-import React from 'react';
-import { ArrowRight, Github, GraduationCap, MapPin } from 'lucide-react';
+import React, { useState } from 'react';
+import { ArrowRight, Github, GraduationCap, MapPin, ZoomIn, ZoomOut } from 'lucide-react';
 import { ArtboardId, PROFILE } from '../../data/portfolio';
 import {
   BoltSticker,
@@ -20,6 +20,8 @@ interface HomeArtboardProps {
 }
 
 export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
+  const [photoZoom, setPhotoZoom] = useState(1);
+
   return (
     <div className="home-artboard">
       <SparkleSticker style={{ top: -18, left: 32, transform: 'rotate(-14deg)' }} color="#f6c445" />
@@ -108,10 +110,31 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
           />
           <div className="polaroid-art polaroid-photo-wrap">
             <img
-              src="/profile.jpg"
+              src="/profile.jpg?v=2"
               alt={PROFILE.fullName}
               className="polaroid-photo"
+              style={{ transform: `scale(${photoZoom})` }}
             />
+            <div className="photo-zoom-controls" aria-label="Photo zoom controls">
+              <button
+                type="button"
+                className="photo-zoom-btn"
+                onClick={() => setPhotoZoom((z) => Math.max(1, Number((z - 0.15).toFixed(2))))}
+                aria-label="Zoom out photo"
+                title="Zoom out photo"
+              >
+                <ZoomOut size={13} />
+              </button>
+              <button
+                type="button"
+                className="photo-zoom-btn"
+                onClick={() => setPhotoZoom((z) => Math.min(1.9, Number((z + 0.15).toFixed(2))))}
+                aria-label="Zoom in photo"
+                title="Zoom in photo"
+              >
+                <ZoomIn size={13} />
+              </button>
+            </div>
           </div>
           <div className="polaroid-caption">
             <span className="polaroid-name">{PROFILE.fullName}</span>
