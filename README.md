@@ -1,4 +1,4 @@
-# Sri Ram Ake — Spatial-Canvas Portfolio (`asrportifolio`)
+# Sri Ram Ake — Spatial-Canvas Portfolio (`portifolio4`)
 
 An interactive, Figma/FigJam-inspired **infinite dotted spatial-canvas portfolio** built with **React + Vite + TypeScript + Framer Motion**.
 
