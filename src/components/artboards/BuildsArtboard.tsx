@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ExternalLink, Github, Sparkles } from 'lucide-react';
+import { ExternalLink, Github, Play, Sparkles } from 'lucide-react';
 import { EXPERIMENTS, PROFILE } from '../../data/portfolio';
 import {
   BoltSticker,
@@ -27,7 +27,11 @@ const MINI_QUESTIONS = [
   },
 ];
 
-export const BuildsArtboard: React.FC = () => {
+interface BuildsArtboardProps {
+  onOpenPodHelpDemo: () => void;
+}
+
+export const BuildsArtboard: React.FC<BuildsArtboardProps> = ({ onOpenPodHelpDemo }) => {
   const [qIdx, setQIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const current = MINI_QUESTIONS[qIdx];
@@ -42,7 +46,7 @@ export const BuildsArtboard: React.FC = () => {
       <RocketSticker style={{ bottom: -22, left: 44, transform: 'rotate(-12deg)' }} />
       <BoltSticker style={{ bottom: 88, right: -18, transform: 'rotate(14deg)' }} />
       <TerminalPillSticker
-        style={{ top: 28, right: 224, transform: 'rotate(-3deg)' }}
+        style={{ top: -15, right: 152, transform: 'rotate(-2.5deg)' }}
         text="6 active repos"
       />
 
@@ -73,33 +77,80 @@ export const BuildsArtboard: React.FC = () => {
       </div>
 
       <div className="builds-grid">
-        {EXPERIMENTS.map((item) => (
-          <a
-            key={item.id}
-            href={item.repoUrl}
-            target="_blank"
-            rel="noreferrer"
-            className={`build-card ${item.highlight ? 'is-featured' : ''}`}
-          >
-            <div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <span className="build-cat" style={{ color: item.accent }}>
-                  {item.highlight ?? item.category}
-                </span>
-                <ExternalLink size={13} color="#96938b" />
+        {EXPERIMENTS.map((item) => {
+          const isDemoCard = item.demoKey === 'podhelp';
+          if (isDemoCard) {
+            return (
+              <div
+                key={item.id}
+                className="build-card is-demo-card"
+              >
+                <div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span className="build-cat" style={{ color: item.accent }}>
+                      {item.highlight ?? item.category}
+                    </span>
+                    <a
+                      href={item.repoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="build-repo-mini"
+                      aria-label={`Open ${item.title} on GitHub`}
+                    >
+                      Repo <ExternalLink size={12} />
+                    </a>
+                  </div>
+                  <h3>{item.title}</h3>
+                  <p>{item.summary}</p>
+                </div>
+                <div className="build-card-footer">
+                  <div className="build-tags">
+                    {item.stack.map((t) => (
+                      <span key={t} className="build-tag">
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                  <button
+                    type="button"
+                    className="build-demo-btn"
+                    onClick={onOpenPodHelpDemo}
+                  >
+                    <Play size={12} fill="currentColor" />
+                    Try Live Demo
+                  </button>
+                </div>
               </div>
-              <h3>{item.title}</h3>
-              <p>{item.summary}</p>
-            </div>
-            <div className="build-tags">
-              {item.stack.map((t) => (
-                <span key={t} className="build-tag">
-                  {t}
-                </span>
-              ))}
-            </div>
-          </a>
-        ))}
+            );
+          }
+          return (
+            <a
+              key={item.id}
+              href={item.repoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className={`build-card ${item.highlight ? 'is-featured' : ''}`}
+            >
+              <div>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <span className="build-cat" style={{ color: item.accent }}>
+                    {item.highlight ?? item.category}
+                  </span>
+                  <ExternalLink size={13} color="#96938b" />
+                </div>
+                <h3>{item.title}</h3>
+                <p>{item.summary}</p>
+              </div>
+              <div className="build-tags">
+                {item.stack.map((t) => (
+                  <span key={t} className="build-tag">
+                    {t}
+                  </span>
+                ))}
+              </div>
+            </a>
+          );
+        })}
       </div>
 
       {/* Tiny Interactive Quiz Demo inspired by QuizMaster Pro */}

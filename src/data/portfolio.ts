@@ -16,7 +16,10 @@ export interface ArtboardMeta {
 }
 
 export const ARTBOARD_WIDTH = 1100;
-export const ARTBOARD_GAP = 110;
+export const ARTBOARD_GAP = 200;
+export const MIN_ZOOM = 0.3;
+export const MAX_ZOOM = 1.6;
+export const DEFAULT_ZOOM = 0.82;
 
 export const ARTBOARDS: ArtboardMeta[] = [
   { id: 'home', label: 'Home', shortTitle: 'Home', x: 0, y: 0 },
@@ -80,6 +83,8 @@ export const PROFILE = {
   linkedinHandle: '/sri-ram-ake',
   github: 'https://github.com/Sriram-ake',
   githubHandle: '@Sriram-ake',
+  resumeUrl: '/Sri-Ram-Ake-Resume.pdf',
+  resumeFileName: 'Sri-Ram-Ake-Resume.pdf',
 };
 
 export interface CaseStudySection {
@@ -275,6 +280,7 @@ export interface ExperimentItem {
   repoUrl: string;
   accent: string;
   highlight?: string;
+  demoKey?: 'podhelp';
 }
 
 export const EXPERIMENTS: ExperimentItem[] = [
@@ -331,13 +337,15 @@ export const EXPERIMENTS: ExperimentItem[] = [
   },
   {
     id: 'podhelp',
-    title: 'PodHelp & Web Explorations',
-    category: 'GitHub Projects',
+    title: 'PodHelp — Live Term Translator',
+    category: 'Chrome Extension · v3.1.0',
     summary:
-      'Ongoing JavaScript tooling and UI experiments exploring developer ergonomics, APIs, and rapid interactive prototypes.',
-    stack: ['JavaScript', 'Web APIs', 'GitHub'],
+      'Manifest V3 Chrome extension that catches heavy words in YouTube/podcast captions and live mic audio, showing plain-English meanings in an obsidian-glass card.',
+    stack: ['Manifest V3', 'JavaScript', 'Shadow DOM', 'Speech API'],
     repoUrl: 'https://github.com/Sriram-ake/podhelp',
     accent: '#0e6ba8',
+    highlight: 'Live Demo',
+    demoKey: 'podhelp',
   },
 ];
 

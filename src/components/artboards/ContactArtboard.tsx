@@ -49,12 +49,12 @@ export const ContactArtboard: React.FC = () => {
   return (
     <article className="contact-artboard">
       <PaperPlaneSticker
-        style={{ top: 52, right: 102, transform: 'rotate(8deg)' }}
+        style={{ top: 26, right: 64, transform: 'rotate(8deg)' }}
         color="#145858"
       />
-      <DaisySticker style={{ top: 62, left: 88, transform: 'rotate(-12deg)' }} size={58} />
-      <HeadphonesSticker style={{ bottom: 64, right: 78, transform: 'rotate(9deg)' }} />
-      <DoodleHeartSticker style={{ top: 152, left: 156, transform: 'rotate(-10deg)' }} />
+      <DaisySticker style={{ top: 28, left: 52, transform: 'rotate(-12deg)' }} size={56} />
+      <HeadphonesSticker style={{ bottom: 18, right: 26, transform: 'rotate(9deg)' }} />
+      <DoodleHeartSticker style={{ top: 24, left: 190, transform: 'rotate(-10deg)' }} />
       <StarburstSticker
         style={{ bottom: -16, left: '50%', transform: 'translateX(-50%) rotate(-2deg)' }}
         label="LET'S COLLABORATE"

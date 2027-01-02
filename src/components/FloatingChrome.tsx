@@ -12,7 +12,7 @@ import {
   Move,
   Search,
 } from 'lucide-react';
-import { ArtboardId, CASE_STUDIES, PROFILE } from '../data/portfolio';
+import { ArtboardId, CASE_STUDIES, MAX_ZOOM, MIN_ZOOM, PROFILE } from '../data/portfolio';
 
 interface FloatingChromeProps {
   activeId: ArtboardId;
@@ -187,23 +187,30 @@ export const FloatingChrome: React.FC<FloatingChromeProps> = ({
         <button
           type="button"
           className="zoom-icon-btn"
-          onClick={() => onZoomChange(Math.max(0.45, Number((zoom - 0.1).toFixed(2))))}
+          onClick={() => onZoomChange(Math.max(MIN_ZOOM, Number((zoom - 0.1).toFixed(2))))}
           aria-label="Zoom out"
         >
           <Minus size={13} />
         </button>
-        <span className="zoom-value">{Math.round(zoom * 100)}%</span>
+        <button
+          type="button"
+          className="zoom-value zoom-value-btn"
+          onClick={onResetView}
+          title="Click to fit canvas to screen"
+        >
+          {Math.round(zoom * 100)}%
+        </button>
         <button
           type="button"
           className="zoom-icon-btn"
-          onClick={() => onZoomChange(Math.min(1.4, Number((zoom + 0.1).toFixed(2))))}
+          onClick={() => onZoomChange(Math.min(MAX_ZOOM, Number((zoom + 0.1).toFixed(2))))}
           aria-label="Zoom in"
         >
           <Plus size={13} />
         </button>
         <span className="zoom-divider" />
         <button type="button" className="zoom-reset-btn" onClick={onResetView}>
-          Reset
+          Fit
         </button>
       </div>
     </>

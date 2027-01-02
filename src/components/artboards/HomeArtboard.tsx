@@ -1,5 +1,14 @@
 import React, { useState } from 'react';
-import { ArrowRight, Github, GraduationCap, MapPin, ZoomIn, ZoomOut } from 'lucide-react';
+import {
+  ArrowRight,
+  Download,
+  Github,
+  GraduationCap,
+  Linkedin,
+  MapPin,
+  ZoomIn,
+  ZoomOut,
+} from 'lucide-react';
 import { ArtboardId, PROFILE } from '../../data/portfolio';
 import {
   BoltSticker,
@@ -25,18 +34,18 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
   return (
     <div className="home-artboard">
       <SparkleSticker style={{ top: -18, left: 32, transform: 'rotate(-14deg)' }} color="#f6c445" />
-      <BoltSticker style={{ top: 44, left: 392, transform: 'rotate(12deg)' }} />
+      <BoltSticker style={{ top: -20, left: 488, transform: 'rotate(12deg)' }} />
       <CoffeeCupSticker style={{ bottom: -22, left: 42, transform: 'rotate(-8deg)' }} />
       <TerminalPillSticker
-        style={{ bottom: 44, left: 404, transform: 'rotate(-4deg)' }}
+        style={{ bottom: -16, left: 460, transform: 'rotate(-3deg)' }}
         text=">_ full-stack + AI"
       />
       <PaperPlaneSticker
-        style={{ bottom: 92, left: 530, transform: 'rotate(-6deg)' }}
+        style={{ top: 18, right: 246, transform: 'rotate(-8deg)' }}
         color="#7b61ff"
       />
       <PixelBotSticker style={{ bottom: -18, right: 64, transform: 'rotate(5deg)' }} />
-      <FigmaCursorTag style={{ top: 34, right: 34 }} name="Sri Ram · building" />
+      <FigmaCursorTag style={{ top: 22, right: 26 }} name="Sri Ram · building" />
 
       <div>
         <div className="home-eyebrow">
@@ -82,12 +91,29 @@ export const HomeArtboard: React.FC<HomeArtboardProps> = ({ onNavigate }) => {
             <ArrowRight size={16} />
           </button>
           <a
+            href={PROFILE.resumeUrl}
+            download={PROFILE.resumeFileName}
+            className="btn-secondary"
+          >
+            <Download size={15} />
+            Resume
+          </a>
+          <a
+            href={PROFILE.linkedin}
+            target="_blank"
+            rel="noreferrer"
+            className="btn-secondary"
+          >
+            <Linkedin size={15} />
+            LinkedIn
+          </a>
+          <a
             href={PROFILE.github}
             target="_blank"
             rel="noreferrer"
             className="btn-secondary"
           >
-            <Github size={16} />
+            <Github size={15} />
             GitHub
           </a>
         </div>

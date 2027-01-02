@@ -1,0 +1,120 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >> endobj
+4 0 obj << /Length 7068 >> stream
+0.078 0.345 0.345 rg
+BT /F2 22 Tf 247.1 744.0 Td (A SRI RAM) Tj ET
+0.10 0.12 0.14 rg
+BT /F2 10.2 Tf 201.9 728.0 Td (Full-Stack Developer & AI Systems Builder) Tj ET
+0.35 0.38 0.42 rg
+BT /F1 8.6 Tf 189.7 715.0 Td (Hyderabad, India  |  +91 9849326138  |  akesurekha@gmail.com) Tj ET
+0.078 0.345 0.345 rg
+BT /F1 8.6 Tf 183.7 703.5 Td (Portfolio  |  github.com/Sriram-ake  |  linkedin.com/in/sri-ram-ake) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 8.6 Tf 113.9 690.0 Td (Published Chrome Extension  *  450+ LeetCode in Java  *  CGPA 8.5  *  Available Immediately) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 670.0 Td (SUMMARY) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 666.0 m 568 666.0 l S
+0.10 0.12 0.14 rg
+BT /F1 8.7 Tf 44.0 654.0 Td (B.Tech Information Technology student \(Class of 2028\) who designs first, then builds the complete product -- React) Tj ET
+0.10 0.12 0.14 rg
+BT /F1 8.7 Tf 44.0 641.8 Td (frontends, Spring Boot and Node.js backends, and Android apps. Published a live Chrome Web Store extension \(PodHelp\)) Tj ET
+0.10 0.12 0.14 rg
+BT /F1 8.7 Tf 44.0 629.6 Td (and built full-stack, Android, and AI projects end to end. Seeking a software / full-stack internship; available immediately for) Tj ET
+0.10 0.12 0.14 rg
+BT /F1 8.7 Tf 44.0 617.4 Td (12-15 months, open to Hyderabad, Bengaluru, Chennai, and remote.) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 599.2 Td (TECHNICAL SKILLS) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 595.2 m 568 595.2 l S
+BT 44.0 583.2 Td 0.10 0.12 0.14 rg /F2 8.7 Tf (Languages: ) Tj 0.28 0.31 0.35 rg /F1 8.7 Tf (Java, JavaScript, TypeScript, Python, Kotlin, Dart, SQL, HTML, CSS) Tj ET
+BT 44.0 571.0 Td 0.10 0.12 0.14 rg /F2 8.7 Tf (Frontend: ) Tj 0.28 0.31 0.35 rg /F1 8.7 Tf (React, Tailwind CSS, Three.js, Vite, Responsive Design, UI/UX Design) Tj ET
+BT 44.0 558.8 Td 0.10 0.12 0.14 rg /F2 8.7 Tf (Backend & Data: ) Tj 0.28 0.31 0.35 rg /F1 8.7 Tf (Spring Boot, Node.js, Express.js, REST APIs, Spring Security \(JWT\), Spring Data JPA, MySQL, MongoDB,) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.7 Tf 44.0 546.6 Td (Firebase) Tj ET
+BT 44.0 534.4 Td 0.10 0.12 0.14 rg /F2 8.7 Tf (Mobile & Tools: ) Tj 0.28 0.31 0.35 rg /F1 8.7 Tf (Android \(Jetpack Compose\), Flutter, Git, GitHub, JDBC, JavaFX) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 516.2 Td (PROJECTS) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 512.2 m 568 512.2 l S
+BT 44.0 500.2 Td 0.10 0.12 0.14 rg /F2 9 Tf (PodHelp -- Live Podcast Terminology Translator) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  Chrome Extension  |  ) Tj 0.078 0.345 0.345 rg /F2 8.2 Tf (Live on Chrome Web Store) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 488.4 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 488.4 Td (Published extension that explains difficult terms live while watching YouTube videos and podcasts, so viewers understand) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 477.2 Td (without pausing.) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 466.0 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 466.0 Td (Shipped to the Chrome Web Store \(v3.1.0\) -- a real product anyone can install and use.) Tj ET
+BT 44.0 450.3 Td 0.10 0.12 0.14 rg /F2 9 Tf (Masteria -- Adaptive Learning RPG) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  Kotlin, Jetpack Compose, Ktor, MongoDB, Firebase, NVIDIA NIM) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 438.5 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 438.5 Td (Android learning game \(Triple Threats team\) where students learn through RPG quests, with an AI mentor that adapts to) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 427.3 Td (each learner.) Tj ET
+BT 44.0 411.6 Td 0.10 0.12 0.14 rg /F2 9 Tf (Developer Command Center) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  React 18, TypeScript, Tailwind CSS, Spring Boot, JWT, JPA) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 399.8 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 399.8 Td (Full-stack dashboard for tracking developer activity, with a clean data-dense UI and a secured Spring Boot API.) Tj ET
+BT 44.0 384.1 Td 0.10 0.12 0.14 rg /F2 9 Tf (SnapGrade -- On-Device AI Grading App) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  Android, CameraX, ML Kit OCR) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 372.3 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 372.3 Td (Grades handwritten answer sheets on the phone itself in about 2 seconds, fully offline -- no internet needed.) Tj ET
+BT 44.0 356.6 Td 0.10 0.12 0.14 rg /F2 9 Tf (GameHub -- Full-Stack Arcade Platform) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  Java 17, Spring Boot, Spring Security \(JWT\), JPA, MySQL) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 344.8 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 344.8 Td (Multi-game arcade platform with leaderboards, XP/badges, and server-side anti-cheat score validation.) Tj ET
+BT 44.0 329.1 Td 0.10 0.12 0.14 rg /F2 9 Tf (Tokito & SahaKarya -- UI/UX Design) Tj 0.35 0.38 0.42 rg /F3 8.2 Tf (  UI/UX Design \(SIH 2026 projects\)) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 317.3 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 317.3 Td (Designed the UI/UX for Tokito, an on-device AI assistant for Android, and SahaKarya, a hyperlocal gig cooperative) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 306.1 Td (platform.) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 287.4 Td (EXPERIENCE) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 283.4 m 568 283.4 l S
+BT 44.0 271.4 Td 0.10 0.12 0.14 rg /F2 9 Tf (APSSDC, Andhra Pradesh -- Intern) Tj 0.35 0.38 0.42 rg /F1 8.4 Tf (   May 2026 - Jul 2026) Tj ET
+0.28 0.31 0.35 rg
+BT /F2 8.2 Tf 52.0 259.6 Td (\225) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 259.6 Td (Applied programming knowledge to hands-on software development tasks and strengthened problem-solving through) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.4 Tf 60.0 248.4 Td (practical work.) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 229.4 Td (EDUCATION) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 225.4 m 568 225.4 l S
+BT 44.0 213.4 Td 0.10 0.12 0.14 rg /F2 9 Tf (Aditya College of Engineering and Technology, Hyderabad) Tj 0.35 0.38 0.42 rg /F1 8.4 Tf (   Expected Apr 2028) Tj ET
+BT 44.0 201.2 Td 0.28 0.31 0.35 rg /F1 8.5 Tf (B.Tech in Information Technology -- ) Tj 0.10 0.12 0.14 rg /F2 8.5 Tf (CGPA 8.5, no backlogs.) Tj 0.28 0.31 0.35 rg /F1 8.5 Tf ( Relevant courses: Data Structures & Algorithms, OOP,) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.5 Tf 44.0 189.7 Td (DBMS, Operating Systems, Computer Networks, Web Technologies.) Tj ET
+0.078 0.345 0.345 rg
+BT /F2 9.6 Tf 44.0 169.7 Td (CERTIFICATIONS & ACTIVITIES) Tj ET
+0.078 0.345 0.345 RG 0.75 w 44 165.7 m 568 165.7 l S
+BT 44.0 153.7 Td 0.10 0.12 0.14 rg /F2 8.6 Tf (Certifications: ) Tj 0.28 0.31 0.35 rg /F1 8.6 Tf (JavaScript Essentials 1 & 2 \(Cisco\); Getting Started with AI \(IBM\); Introduction to Red Hat.) Tj ET
+BT 44.0 141.2 Td 0.10 0.12 0.14 rg /F2 8.6 Tf (Problem solving: ) Tj 0.28 0.31 0.35 rg /F1 8.6 Tf (450+ LeetCode problems solved in Java. ) Tj 0.10 0.12 0.14 rg /F2 8.6 Tf (Hackathons: ) Tj 0.28 0.31 0.35 rg /F1 8.6 Tf (Bengaluru Hacks 2027, Hackcelerate '27, EY) Tj ET
+0.28 0.31 0.35 rg
+BT /F1 8.6 Tf 44.0 129.4 Td (Techathon 7.0, SIH 2026 project design.) Tj ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+6 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+7 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >> endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000261 00000 n 
+0000007381 00000 n 
+0000007451 00000 n 
+0000007526 00000 n 
+trailer << /Size 8 /Root 1 0 R >>
+startxref
+7604
+%%EOF

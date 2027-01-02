@@ -1,5 +1,5 @@
 import React from 'react';
-import { Cloud, Cpu, Server, Sparkles } from 'lucide-react';
+import { Cloud, Cpu, Download, Linkedin, Server, Sparkles } from 'lucide-react';
 import { INTERESTS, JOURNEY_STAMPS, PROFILE } from '../../data/portfolio';
 import {
   CoffeeCupSticker,
@@ -50,6 +50,25 @@ export const AboutArtboard: React.FC = () => {
             Spring Boot workspace, a Kotlin learning RPG, or a cross-platform AI OS, I like
             taking ideas all the way from concept to working repository.
           </p>
+          <div className="about-actions">
+            <a
+              href={PROFILE.resumeUrl}
+              download={PROFILE.resumeFileName}
+              className="btn-primary about-action-btn"
+            >
+              <Download size={14} />
+              Download Resume
+            </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary about-action-btn"
+            >
+              <Linkedin size={14} />
+              LinkedIn
+            </a>
+          </div>
         </div>
 
         {/* Passport Card */}

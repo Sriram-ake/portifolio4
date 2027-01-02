@@ -3,7 +3,10 @@ import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRight,
   Copy,
+  Download,
   ExternalLink,
+  Headphones,
+  Linkedin,
   RotateCcw,
   Search,
   Terminal,
@@ -22,6 +25,7 @@ interface CommandPaletteProps {
   onNavigate: (id: ArtboardId) => void;
   onResetView: () => void;
   onCopyEmail: () => void;
+  onOpenPodHelpDemo: () => void;
 }
 
 interface PaletteItem {
@@ -40,6 +44,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
   onNavigate,
   onResetView,
   onCopyEmail,
+  onOpenPodHelpDemo,
 }) => {
   const [query, setQuery] = useState('');
   const [selectedIndex, setSelectedIndex] = useState(0);
@@ -61,6 +66,45 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
 
     const actionItems: PaletteItem[] = [
       {
+        id: 'act-resume',
+        group: 'Quick Actions',
+        label: 'Download Resume (PDF)',
+        hint: PROFILE.resumeFileName,
+        keywords: 'resume cv pdf download hire',
+        kind: 'action',
+        action: () => {
+          const link = document.createElement('a');
+          link.href = PROFILE.resumeUrl;
+          link.download = PROFILE.resumeFileName;
+          link.click();
+          onClose();
+        },
+      },
+      {
+        id: 'act-linkedin',
+        group: 'Quick Actions',
+        label: 'Open LinkedIn Profile',
+        hint: PROFILE.linkedinHandle,
+        keywords: 'linkedin profile social connect network',
+        kind: 'action',
+        action: () => {
+          window.open(PROFILE.linkedin, '_blank', 'noreferrer');
+          onClose();
+        },
+      },
+      {
+        id: 'act-podhelp-demo',
+        group: 'Quick Actions',
+        label: 'Launch PodHelp Live Demo',
+        hint: 'Interactive Chrome ext demo',
+        keywords: 'podhelp live demo chrome extension podcast captions',
+        kind: 'action',
+        action: () => {
+          onOpenPodHelpDemo();
+          onClose();
+        },
+      },
+      {
         id: 'act-email',
         group: 'Quick Actions',
         label: 'Copy Email Address',
@@ -75,9 +119,9 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
       {
         id: 'act-reset',
         group: 'Quick Actions',
-        label: 'Reset Canvas Zoom',
-        hint: '82%',
-        keywords: 'zoom reset center view canvas',
+        label: 'Fit Canvas to Screen',
+        hint: 'Auto zoom',
+        keywords: 'zoom reset fit center view canvas',
         kind: 'action',
         action: () => {
           onResetView();
@@ -114,7 +158,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     ];
 
     return [...navItems, ...actionItems, ...repoItems];
-  }, [onNavigate, onResetView, onCopyEmail, onClose]);
+  }, [onNavigate, onResetView, onCopyEmail, onOpenPodHelpDemo, onClose]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -217,6 +261,9 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
                       <span className="palette-item-left">
                         {item.kind === 'nav' && <ArrowRight size={13} />}
                         {item.kind === 'repo' && <ExternalLink size={13} />}
+                        {item.id === 'act-resume' && <Download size={13} />}
+                        {item.id === 'act-linkedin' && <Linkedin size={13} />}
+                        {item.id === 'act-podhelp-demo' && <Headphones size={13} />}
                         {item.id === 'act-email' && <Copy size={13} />}
                         {item.id === 'act-reset' && <RotateCcw size={13} />}
                         <span className="palette-item-label">{item.label}</span>
